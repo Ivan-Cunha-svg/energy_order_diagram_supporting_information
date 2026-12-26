@@ -4,6 +4,8 @@
 
 Author: Ivan E. Cunha, Independent Researcher, Florianópolis, Santa Catarina, Brazil.
 
+Archived with the supplementary material on Zenodo: https://doi.org/10.5281/zenodo.25660894.
+
 Status: article in preparation for submission. Section numbers S1 to S12 are those of the supplementary material of the article.
 
 This archive contains the code of the numerical checks and of the analyses of published data, with their outputs, the
@@ -68,8 +70,9 @@ one script, as a PDF, used in the article or in the supplementary material, and 
 - `forward.py` (exact curves, errors of the instrument), `protocol.py` (the reading), `train.py` (training systems, fixed seed).
 - `1_generate.py`, `2_answer.py`, `3_open_key.py`: the test on 60 systems (`blind_curves.npz`, `blind_answers.json`, `blind_key.json`, `blind_output.txt`).
 - `requirements_sweep.py`: what the line asks of the data. `error_correlation.py`: correlation of the errors of *E_r* and *RT s*. `fig_blind_test.py` (Fig. S2).
-- The blind systems were drawn once from the entropy of the operating system, without a stored seed, so they cannot be drawn again. The history of this
-  repository keeps the order: the protocol, the curves, and the SHA-256 of the key; then the answers; then the key.
+- The blind systems were drawn once from the entropy of the operating system, without a stored seed, so they cannot be drawn again. The protocol, the curves,
+  and the SHA-256 of the key were recorded in the version history of the working repository before the answers, and the answers before the key. That history is not
+  part of this archive, which holds the final files; `3_open_key.py` checks the key against its SHA-256.
 
 **`robustness/`**: systems that depart from the assumptions, read by the protocol of `blind_test/`.
 - `sites.py` (exact curves for any set of sites), `prefactor.py` (prefactor that varies from site to site), `tails.py` (Gaussian, exponential, cut and soft edges, a few stronger sites, two bands), `partial_exchange.py` (layers in neither limit), `fig_robustness.py` (Fig. S3).
@@ -108,6 +111,17 @@ data; the reading errors are stated in the scripts. Please cite the sources:
 
 Rate equations used in `published_models/xia2007_uniform.py`: X. Xia et al., *Appl. Surf. Sci.* 253, 5851 (2007),
 doi:10.1016/j.apsusc.2006.12.070; W. Rudziński, T. Pańczyk, *J. Phys. Chem. B* 104, 9149 (2000), doi:10.1021/jp000045m.
+
+## License
+
+- Code (`*.py`, `*.sh`): MIT License, in `LICENSE`.
+- Printed outputs, computed data, digitized points, figures of the supplementary material (Figs. S1 to S6), and this text: Creative Commons Attribution 4.0
+  International (CC BY 4.0), in `LICENSE-CC-BY-4.0.txt`. For the digitized points, please also cite the sources listed under Data.
+- Figures of the article (`fig_two_limits`, `fig_energy_order_diagram`, `fig_initial_coverage`, `fig_measured_data`): not covered by these licenses. They are
+  included for reading, and their reuse follows the terms of the article.
+
+To cite: I. E. Cunha, "Supplementary material, code, and data for: An energy–order diagram for desorption from heterogeneous surfaces," Zenodo (2026),
+https://doi.org/10.5281/zenodo.25660894.
 
 ## Note on the use of AI tools
 
