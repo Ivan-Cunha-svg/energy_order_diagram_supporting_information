@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy
+matplotlib>=3.8
+mpmath
+pillow
+numba

@@ -1,0 +1,74 @@
+1) mean energies, kJ/mol, at n = [0.3   0.1   0.03  0.01  0.003]
+  k=1 equilibrium E_r [87.9  94.99 96.86 97.3  97.45]  identity [87.9  94.99 96.86 97.3  97.45]  leaving [74.35 78.19 79.47 79.82 79.95]  adsorbed [93.17 96.33 97.19 97.4  97.48]
+  k=1 isolated    E_r [90.38 97.37 99.15 99.61 99.79]  identity [90.38 97.37 99.15 99.61 99.79]  leaving [87.94 95.45 97.87 98.68 99.1 ]  adsorbed [93.59 97.21 98.5  98.99 99.28]
+  k=2 equilibrium E_r [77.63 86.49 91.51 93.62 94.55]  identity [77.63 86.49 91.51 93.62 94.55]  leaving [68.55 71.47 72.72 73.12 73.27]  adsorbed [84.5  90.1  93.1  94.28 94.78]
+  k=2 isolated    E_r [80.29 89.28 94.51 96.93 98.28]  identity [80.29 89.28 94.51 96.93 98.28]  leaving [77.85 86.94 92.39 95.08 96.73]  adsorbed [84.99 90.95 94.52 96.31 97.44]
+  k=3 equilibrium E_r [72.58 80.35 85.96 89.13 91.09]  identity [72.58 80.35 85.96 89.13 91.09]  leaving [66.21 68.39 69.43 69.79 69.93]  adsorbed [78.84 84.51 88.44 90.54 91.74]
+  k=3 isolated    E_r [75.31 83.34 89.21 92.73 95.23]  identity [75.31 83.34 89.21 92.73 95.23]  leaving [72.88 80.96 86.93 90.57 93.25]  adsorbed [79.45 85.46 89.89 92.59 94.59]
+2) s between initial coverages n0 and 0.95 n0, isolated sites, same time and temperature, when the larger dose has fallen to 0.95 and 0.8 of n0
+  k=1 n0=0.5: random [1. 1.]   strongest first [ 8.94 15.82]
+  k=1 n0=0.2: random [1. 1.]   strongest first [3.38 3.83]
+  k=2 n0=0.5: random [1. 1.]   strongest first [ 6.83 10.6 ]
+  k=2 n0=0.2: random [1. 1.]   strongest first [4.37 5.5 ]
+  k=3 n0=0.5: random [1. 1.]   strongest first [5.34 7.37]
+  k=3 n0=0.2: random [1. 1.]   strongest first [4.06 5.02]
+3) partial exchange by hops, k = 2. Along one curve from n0 = 0.1: smallest s after 0.1 % of the layer has left / share of the layer gone when s passes 1 / s at n = 0.5 n0
+  equilibrium at 300 K  H=0          1.28   0.000    2.65
+  equilibrium at 300 K  H=1          1.27   0.000    2.57
+  equilibrium at 300 K  H=10         1.23   0.000    2.30
+  equilibrium at 300 K  H=100        1.09   0.000    2.04
+  equilibrium at 300 K  H=10000      1.06   0.000    1.99
+  equilibrium at 200 K  H=0          1.28   0.000    2.41
+  equilibrium at 200 K  H=1        -15.99   0.002    2.36
+  equilibrium at 200 K  H=10      -104.04   0.030    2.21
+  equilibrium at 200 K  H=100     -141.51   0.045    2.04
+  equilibrium at 200 K  H=10000    -41.58   0.003    1.99
+  strongest first       H=0          1.28   0.000    2.18
+  strongest first       H=1        -52.78   0.045    2.16
+  strongest first       H=10      -163.96   0.116    2.16
+  strongest first       H=100     -246.96   0.075    2.04
+  strongest first       H=10000    -89.03   0.003    1.99
+  random                H=0          1.85   0.000    6.21
+  random                H=1          1.60   0.000    6.19
+  random                H=10         1.27   0.000    3.81
+  random                H=100        1.09   0.000    2.05
+  random                H=10000      1.06   0.000    1.99
+   Between initial coverages n0 and 0.95 n0 at the same time: smallest s while more than 5 % of the larger dose is left, n0 = 0.05, 0.1, 0.3, 0.6
+  equilibrium at 200 K  H=0      [1.465 1.699 3.055 5.791]
+  equilibrium at 200 K  H=1      [1.444 1.63  1.994 3.589]
+  equilibrium at 200 K  H=10     [1.33  1.414 1.643 2.41 ]
+  equilibrium at 200 K  H=100    [1.112 1.192 1.441 1.784]
+  equilibrium at 200 K  H=10000  [1.077 1.145 1.383 1.678]
+  strongest first       H=0      [2.402 3.143 4.86  6.671]
+  strongest first       H=1      [1.356 1.447 2.323 3.776]
+  strongest first       H=10     [1.298 1.373 1.641 2.509]
+  strongest first       H=100    [1.113 1.193 1.441 1.805]
+  strongest first       H=10000  [1.077 1.145 1.383 1.678]
+  random                H=0      [1. 1. 1. 1.]
+  random                H=1      [1. 1. 1. 1.]
+  random                H=10     [1. 1. 1. 1.]
+  random                H=100    [1. 1. 1. 1.]
+  random                H=10000  [1. 1. 1. 1.]
+4) few energies: E_r, s and occupancy of the strongest kind at n = [0.5   0.3   0.2   0.15  0.12  0.1   0.08  0.05  0.02  0.005]
+  85 (90 %) and 100 (10 %)         equilibrium E_r [85.  85.1 85.3 86.  88.  92.  96.4 98.9 99.5 99.6]
+                                                s   [1.25 1.48 1.92 2.6  3.48 3.84 3.06 1.8  1.21 1.05]
+                                                y   [1.   0.99 0.98 0.96 0.93 0.86 0.74 0.48 0.19 0.05]
+  85 (90 %) and 100 (10 %)         isolated    E_r [ 85.   85.   85.1  85.3  85.8  98.1 100.  100.  100.  100. ]
+                                                s   [ 1.25  1.49  1.98  2.93  5.61 50.81  1.    1.    1.    1.  ]
+                                                y   [1.   1.   0.99 0.99 0.99 0.98 0.8  0.5  0.2  0.05]
+  80 (80 %), 90 (15 %), 100 (5 %)  equilibrium E_r [80.2 81.2 84.4 87.  88.2 88.9 89.9 94.  98.6 99.3]
+                                                s   [1.59 2.26 2.76 2.55 2.4  2.39 2.52 2.69 1.48 1.09]
+                                                y   [1.   1.   0.99 0.99 0.97 0.96 0.93 0.79 0.37 0.09]
+  80 (80 %), 90 (15 %), 100 (5 %)  isolated    E_r [ 80.2  80.7  88.2  90.1  90.2  90.4  90.7  98.1 100.  100. ]
+                                                s   [ 1.62  2.71 11.91  1.47  1.66  1.9   2.41  9.58  1.    1.  ]
+                                                y   [1.   1.   1.   0.99 0.99 0.98 0.97 0.93 0.4  0.1 ]
+  the same, spread 1 kJ/mol        equilibrium E_r [80.3 81.5 84.5 86.9 88.2 89.  90.1 94.  98.6 99.6]
+                                                s   [1.68 2.26 2.7  2.56 2.44 2.43 2.53 2.62 1.52 1.11]
+                                                y   [1.   1.   1.   1.   0.99 0.99 0.98 0.95 0.74 0.33]
+  the same, spread 1 kJ/mol        isolated    E_r [ 80.6  81.8  88.9  90.2  90.5  90.8  91.5  98.8 100.3 101.1]
+                                                s   [1.86 2.99 9.43 1.76 1.9  2.16 2.69 7.79 1.15 1.13]
+                                                y   [1.   1.   1.   1.   1.   1.   0.99 0.98 0.83 0.6 ]
+5) associative desorption in internal equilibrium: smallest s, and E_r + kRT [s + 2n/(1 - n)] - 2 Emax at n = [0.3   0.1   0.03  0.01  0.003]
+  k=1 s [8.84 3.79 2.46 2.14 2.04]  E_r [175.8 190.  193.7 194.6 194.9]  [0. 0. 0. 0. 0.]
+  k=2 s [8.13 5.2  3.34 2.54 2.18]  E_r [155.3 173.  183.  187.2 189.1]  [0.09 0.   0.   0.   0.  ]
+  k=3 s [6.56 5.04 3.69 2.89 2.38]  E_r [145.2 160.7 171.9 178.3 182.2]  [0.68 0.05 0.01 0.   0.  ]

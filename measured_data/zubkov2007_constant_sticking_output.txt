@@ -1,0 +1,13 @@
+exponential  chi2    45.9 (113 points)  energies 7.04, 1.10  log10 nu 11.81  largest shifts: T 0.07 K, ln theta 0.08
+Gaussian     chi2  1132.0 (113 points)  energies 13.57, 3.31  log10 nu 22.59  largest shifts: T 0.95 K, ln theta 0.37
+edge k=16    chi2    50.8 (113 points)  energies 8.18, 22.79  log10 nu 13.83  largest shifts: T 0.04 K, ln theta 0.04  Emax 31.0
+edge k=11    chi2    89.0 (113 points)  energies 8.68, 17.48  log10 nu 14.74  largest shifts: T 0.14 K, ln theta 0.04  Emax 26.2
+edge k=8     chi2   175.5 (113 points)  energies 9.32, 14.49  log10 nu 15.92  largest shifts: T 0.30 K, ln theta 0.04  Emax 23.8
+edge k=6     chi2   353.6 (113 points)  energies 10.05, 12.64  log10 nu 17.31  largest shifts: T 0.52 K, ln theta 0.07  Emax 22.7
+edge k=5     chi2   566.5 (113 points)  energies 10.58, 11.79  log10 nu 18.37  largest shifts: T 0.70 K, ln theta 0.08  Emax 22.4
+edge k=4     chi2  1033.2 (113 points)  energies 10.82, 10.59  log10 nu 19.04  largest shifts: T 0.94 K, ln theta 0.12  Emax 21.4
+edge k=3     chi2  1520.7 (113 points)  energies 3.11, 2.86  log10 nu 6.03  largest shifts: T 0.32 K, ln theta 0.37  Emax 6.0
+edge k=2.6   chi2  1564.8 (113 points)  energies 2.70, 2.08  log10 nu 5.21  largest shifts: T 0.41 K, ln theta 0.46  Emax 4.8
+edge k=2     chi2  1610.9 (113 points)  energies 2.60, 1.51  log10 nu 4.91  largest shifts: T 0.41 K, ln theta 0.49  Emax 4.1
+edge k=1.5   chi2  1631.9 (113 points)  energies 2.55, 1.17  log10 nu 4.77  largest shifts: T 0.46 K, ln theta 0.49  Emax 3.7
+edge k=1     chi2  1652.7 (113 points)  energies 2.48, 0.94  log10 nu 4.64  largest shifts: T 0.49 K, ln theta 0.50  Emax 3.4

@@ -1,0 +1,70 @@
+key matches its published SHA-256
+
+kind   regime  read as | k: true  read   +-  | Emax: true   read   +-  | resolved | E_r at lowest n
+edge   isol    isol    |  1.47   1.38  0.12 |      130.0   129.8   1.9 | yes      |  128.9
+edge   isol    isol    |  1.27   1.21  0.24 |      127.1   126.3   1.6 | yes      |  125.5
+edge   isol    isol    |  1.34   1.27  0.11 |      123.9   123.6   1.6 | yes      |  123.1
+edge   isol    isol    |  2.68   2.17  0.20 |      139.5   137.4   1.8 | yes      |  133.4
+edge   isol    isol    |  1.50   1.40  0.12 |      115.9   114.6   1.6 | yes      |  115.0
+edge   equi    equi    |  2.06   1.74  0.18 |       68.8    68.8   1.2 | yes      |   64.6
+edge   isol    isol    |  1.93   1.82  0.17 |       73.2    71.9   1.3 | yes      |   70.2
+edge   isol    isol    |  1.81   1.70  0.21 |      149.1   147.8   1.8 | yes      |  147.8
+edge   equi    equi    |  2.15   2.25  0.22 |      109.1   111.1   1.8 | yes      |  102.9
+edge   equi    equi    |  2.47   2.35  0.30 |      119.7   118.0   1.9 | yes      |  113.1
+edge   equi    equi    |  1.29   1.29  0.12 |       71.8    73.1   1.2 | yes      |   70.4
+edge   equi    equi    |  1.11   1.16  0.25 |      123.3   123.4   1.7 | yes      |  120.3
+edge   equi    equi    |  2.64   2.41  0.59 |      110.4   109.8   2.7 | no       |  102.7
+edge   equi    equi    |  1.59   1.55  0.31 |      109.5   108.3   1.8 | yes      |  103.7
+edge   isol    isol    |  2.86   2.31  0.37 |       85.0    83.8   1.4 | yes      |   82.4
+edge   isol    isol    |  1.04   0.98  0.11 |      130.6   130.6   1.9 | yes      |  130.4
+edge   isol    isol    |  1.43   1.39  0.13 |       84.5    84.2   1.6 | yes      |   83.3
+edge   equi    equi    |  2.32   2.08  0.41 |      126.7   124.8   2.5 | yes      |  115.8
+edge   equi    equi    |  1.77   1.62  0.20 |      132.2   132.6   2.0 | yes      |  126.4
+edge   isol    isol    |  2.41   2.24  0.22 |      121.5   121.5   2.0 | yes      |  117.1
+edge   equi    equi    |  1.63   1.59  0.32 |      139.5   138.9   2.4 | yes      |  133.9
+edge   isol    isol    |  2.85   2.33  0.31 |      100.9   100.1   2.0 | yes      |   98.9
+edge   equi    equi    |  2.19   2.03  0.19 |      143.3   142.6   2.4 | yes      |  134.8
+gauss  equi    equi    |     -   3.46  0.79 |      110.2   145.0   6.1 | no       |  126.8   (Gaussian: mean energy)
+gauss  equi    equi    |     -   3.07  0.63 |       51.7    72.0   2.7 | no       |   61.3   (Gaussian: mean energy)
+edge   isol    isol    |  1.11   1.09  0.16 |      121.9   122.0   1.6 | yes      |  122.8
+edge   equi    equi    |  2.78   2.41  0.48 |      146.3   148.0   2.7 | yes      |  139.8
+edge   isol    isol    |  1.21   1.12  0.15 |      129.1   128.0   1.8 | yes      |  127.7
+edge   equi    equi    |  1.93   1.84  0.16 |      143.1   142.1   2.3 | yes      |  133.0
+gauss  equi    equi    |     -   3.17  0.71 |       54.8    75.2   3.8 | no       |   64.3   (Gaussian: mean energy)
+edge   equi    equi    |  1.98   1.75  0.21 |      103.3   102.8   1.4 | yes      |   98.4
+edge   equi    equi    |  1.54   1.69  0.15 |       91.7    90.1   1.4 | yes      |   86.2
+edge   equi    equi    |  2.16   2.01  0.28 |      123.1   122.4   2.1 | yes      |  116.7
+edge   equi    equi    |  1.68   1.69  0.26 |      139.1   138.3   2.2 | yes      |  135.5
+gauss  isol    isol    |     -   5.50  0.89 |       77.7   115.5  11.0 | no       |  103.7   (Gaussian: mean energy)
+edge   equi    equi    |  1.78   1.73  0.16 |       85.2    86.1   1.5 | yes      |   82.8
+gauss  equi    equi    |     -   3.97  1.16 |       86.4   128.3   8.0 | no       |  107.9   (Gaussian: mean energy)
+edge   isol    isol    |  2.53   2.20  0.22 |       92.8    91.1   1.8 | yes      |   88.9
+edge   equi    equi    |  2.68   2.52  0.70 |       68.5    70.3   2.2 | no       |   67.7
+gauss  equi    equi    |     -   3.94  1.26 |      107.4   138.9   7.8 | no       |  121.4   (Gaussian: mean energy)
+edge   isol    isol    |  1.57   1.48  0.12 |      104.4   103.5   1.4 | yes      |  102.4
+gauss  isol    isol    |     -   5.04  1.42 |       95.2   127.6   6.6 | no       |  115.4   (Gaussian: mean energy)
+edge   equi    equi    |  2.99   2.52  0.28 |       69.7    68.7   1.7 | yes      |   63.0
+edge   isol    isol    |  1.54   1.37  0.16 |      127.9   126.4   1.7 | yes      |  125.7
+edge   isol    isol    |  1.07   1.01  0.12 |      148.8   151.1   1.9 | yes      |  151.5
+gauss  isol    isol    |     -   3.52  0.91 |       61.8    81.6   3.4 | no       |   73.4   (Gaussian: mean energy)
+edge   isol    isol    |  1.91   1.80  0.17 |      116.4   113.0   1.5 | yes      |  110.6
+gauss  isol    isol    |     -   5.25  1.13 |       72.6   115.4   9.2 | no       |  101.6   (Gaussian: mean energy)
+edge   isol    isol    |  2.10   2.10  0.20 |       64.6    64.0   1.6 | yes      |   62.6
+edge   isol    isol    |  1.68   1.51  0.13 |      136.1   134.7   1.6 | yes      |  133.8
+gauss  equi    equi    |     -   3.14  0.83 |       66.4    97.2   6.0 | no       |   83.7   (Gaussian: mean energy)
+edge   equi    equi    |  1.35   1.34  0.14 |      126.4   127.1   1.7 | yes      |  122.5
+gauss  equi    equi    |     -   4.82  1.30 |       93.5   135.5   7.7 | no       |  115.1   (Gaussian: mean energy)
+edge   equi    equi    |  2.69   2.13  0.19 |      143.4   139.2   2.4 | yes      |  129.6
+edge   equi    equi    |  1.43   1.38  0.15 |       69.0    70.3   1.4 | yes      |   68.0
+edge   equi    equi    |  2.05   1.83  0.25 |      122.3   122.4   1.7 | yes      |  114.1
+edge   equi    equi    |  2.09   1.75  0.25 |       91.1    89.8   1.6 | yes      |   84.8
+edge   isol    isol    |  1.91   1.63  0.16 |      120.0   118.8   1.7 | yes      |  116.9
+gauss  isol    isol    |     -   5.74  0.76 |      103.1   140.1   4.9 | no       |  125.1   (Gaussian: mean energy)
+edge   equi    equi    |  2.59   2.26  0.29 |      127.5   124.8   2.3 | yes      |  118.3
+
+exchange read correctly: 60/60
+edge resolved: 46/48 systems with an edge, 0/12 Gaussian ones
+k:    mean error -0.16, rms 0.23, within 2 s.e. 44/46
+Emax: mean error -0.66, rms 1.42 kJ/mol, within 2 s.e. 45/46
+Arrhenius at the lowest coverage, taken as Emax: mean error -4.15, rms 5.26 kJ/mol
+k within 0.5 and Emax within 3 %: 42/48 systems with an edge

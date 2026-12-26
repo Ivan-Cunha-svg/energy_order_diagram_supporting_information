@@ -1,0 +1,13 @@
+1) small step: weights of the exponentials in the approach of the coverage to equilibrium
+  w =  0.0 RT, hops 0: asymmetry 0.0e+00, coverage 0.50, exponentials with weight 2, smallest weight 2.1e-04 (all > 0), logarithmic rate from 2.000 to 2.000, largest increase 1.7e-13
+  w =  1.5 RT, hops 0: asymmetry 1.7e-16, coverage 0.50, exponentials with weight 12, smallest weight 1.3e-10 (all > 0), logarithmic rate from 0.548 to 0.161, largest increase 0.0e+00
+  w =  1.5 RT, hops 5: asymmetry 4.4e-16, coverage 0.50, exponentials with weight 12, smallest weight 3.7e-08 (all > 0), logarithmic rate from 0.521 to 0.182, largest increase 0.0e+00
+  w = -1.5 RT, hops 0: asymmetry 5.3e-15, coverage 0.50, exponentials with weight 12, smallest weight 7.9e-08 (all > 0), logarithmic rate from 23.131 to 8.835, largest increase 0.0e+00
+2) direct check of the weights: relative change of the coverage after a step of 0.1 % in a, by matrix exponential
+  t = 0.3: 0.94110  sum of exponentials 0.94113
+  t = 1: 0.82843  sum of exponentials 0.82849
+  t = 3: 0.59610  sum of exponentials 0.59618
+3) the same ring emptied into vacuum from the full layer: local order s at n = 0.8, 0.5, 0.2
+  w = 0 RT, hops 0: [1.0, 1.0, 1.0]
+  w = 1.5 RT, hops 0: [-0.66, 0.45, 0.8]
+  w = 1.5 RT, hops 5: [-0.95, 0.38, 0.82]

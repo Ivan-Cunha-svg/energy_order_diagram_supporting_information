@@ -1,0 +1,12 @@
+1) R T ln(nu t), kJ/mol, for nu = 1e13 (1e15) 1/s
+  T = 40 K  t = 1 s:   10.0 (  11.5)  t = 1 h:   12.7 (  14.2)  t = 1 day:   13.7 (  15.3)
+  T = 100 K  t = 1 s:   24.9 (  28.7)  t = 1 h:   31.7 (  35.5)  t = 1 day:   34.3 (  38.2)
+  T = 200 K  t = 1 s:   49.8 (  57.4)  t = 1 h:   63.4 (  71.1)  t = 1 day:   68.7 (  76.3)
+  T = 300 K  t = 1 s:   74.7 (  86.2)  t = 1 h:   95.1 ( 106.6)  t = 1 day:  103.0 ( 114.5)
+  T = 400 K  t = 1 s:   99.6 ( 114.9)  t = 1 h:  126.8 ( 142.1)  t = 1 day:  137.4 ( 152.7)
+  T = 600 K  t = 1 s:  149.3 ( 172.3)  t = 1 h:  190.2 ( 213.2)  t = 1 day:  206.0 ( 229.0)
+2) residence time at 300 K, nu = 1e13 1/s: 30 kJ/mol: 1.7e-08 s  45 kJ/mol: 6.8e-06 s  60 kJ/mol: 0.0028 s  75 kJ/mol: 1.1 s  95 kJ/mol: 3.5e+03 s
+3) mean time to empty a sphere, a^2/(15 D)
+  crystal, a = 1 um, D = 1e-14 m2/s: 6.7 s
+  pellet, a = 1 mm, macropore diffusivity 2e-6 m2/s, porosity 0.35, retention factor 1e4: D_ap = 1.1e-10 m2/s, 619 s
+  check of 1/15 with the series: 6/pi^4 sum j^-4 = 0.066667 = 1/15 = 0.066667

@@ -1,0 +1,27 @@
+1) (E_r + kRT s - Emax), kJ/mol, at n = [0.3   0.1   0.03  0.01  0.003]
+  k=1 Da=0        s=[4.86 2.06 1.34 1.16 1.08]  [2.49 2.49 2.49 2.49 2.49]  (kRT=2.49)
+  k=1 Da=1        s=[4.85 2.05 1.33 1.15 1.07]  [2.26 2.27 2.3  2.33 2.37]  (kRT=2.49)
+  k=1 Da=100      s=[4.85 2.01 1.26 1.08 1.02]  [0.19 0.19 0.19 0.19 0.19]  (kRT=2.49)
+  k=1 Da=10000    s=[4.85 2.01 1.26 1.08 1.02]  [0. 0. 0. 0. 0.]  (kRT=2.49)
+  k=1 Da=1e+06    s=[4.85 2.01 1.26 1.08 1.02]  [0. 0. 0. 0. 0.]  (kRT=2.49)
+  k=2 Da=0        s=[4.95 3.15 2.1  1.62 1.34]  [4.99 4.99 4.99 4.99 4.99]  (kRT=4.99)
+  k=2 Da=1        s=[4.9  3.12 2.08 1.6  1.34]  [4.45 4.66 4.8  4.87 4.92]  (kRT=4.99)
+  k=2 Da=100      s=[4.52 2.75 1.76 1.33 1.13]  [0.35 0.5  0.76 1.04 1.32]  (kRT=4.99)
+  k=2 Da=10000    s=[4.49 2.71 1.7  1.28 1.09]  [0.05 0.01 0.01 0.01 0.01]  (kRT=4.99)
+  k=2 Da=1e+06    s=[4.49 2.71 1.7  1.28 1.09]  [0.04 0.   0.   0.   0.  ]  (kRT=4.99)
+  k=3 Da=0        s=[4.3  3.23 2.44 1.97 1.64]  [7.48 7.48 7.48 7.48 7.48]  (kRT=7.48)
+  k=3 Da=1        s=[4.21 3.18 2.42 1.96 1.63]  [6.48 6.96 7.23 7.36 7.42]  (kRT=7.48)
+  k=3 Da=100      s=[3.74 2.68 1.97 1.58 1.34]  [0.68 0.69 1.24 1.98 2.99]  (kRT=7.48)
+  k=3 Da=10000    s=[3.71 2.63 1.88 1.45 1.19]  [0.35 0.03 0.02 0.03 0.04]  (kRT=7.48)
+  k=3 Da=1e+06    s=[3.71 2.63 1.88 1.45 1.19]  [0.34 0.02 0.   0.   0.  ]  (kRT=7.48)
+2) independent sites, random distributions
+  Da=0        smallest s = 1.0000   cases where (s-1)/r increases with r: 33/60
+  Da=1        smallest s = 1.0000   cases where (s-1)/r increases with r: 40/60
+  Da=30       smallest s = 1.0000   cases where (s-1)/r increases with r: 26/60
+  Da=1000     smallest s = 1.0001   cases where (s-1)/r increases with r: 5/60
+  Da=1e+06    smallest s = 1.0000   cases where (s-1)/r increases with r: 0/60
+3) mean-field attraction, uniform surface, omega = RT and 2RT: smallest s (without readsorption s = 1 - omega*theta/RT)
+  omega=1RT vacuum, no readsorption: s min = 0.05
+  omega=1RT layer in equilibrium, with readsorption: s min = 1.00
+  omega=2RT vacuum, no readsorption: s min = -0.90
+  omega=2RT layer in equilibrium, with readsorption: s min = 0.83
